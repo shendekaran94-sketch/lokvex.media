@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>LOKVEX Media – Local Business Visibility &amp; Review Solutions</title>
+  <meta name="description" content="LOKVEX Media helps local businesses strengthen their Google presence with profile management, NFC and QR review solutions and local SEO support.">
+  <meta name="theme-color" content="#0B1220">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LOKVEX Media – Be Seen. Be Trusted. Grow.">
+  <meta property="og:description" content="Google Business Profile management, review solutions and local visibility support for local businesses.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563EB'/%3E%3Cpath d='M16 6.5c-3.6 0-6.5 2.8-6.5 6.4 0 4.7 6.5 11.1 6.5 11.1s6.5-6.4 6.5-11.1c0-3.6-2.9-6.4-6.5-6.4z' fill='%23fff'/%3E%3Ccircle cx='16' cy='12.9' r='2.4' fill='%232563EB'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Outfit:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Icon sprite: every icon on the page is drawn from here -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="logo-mark" viewBox="0 0 32 32">
+      <rect width="32" height="32" rx="8" fill="#2563EB"/>
+      <path d="M16 6.5c-3.6 0-6.5 2.8-6.5 6.4 0 4.7 6.5 11.1 6.5 11.1s6.5-6.4 6.5-11.1c0-3.6-2.9-6.4-6.5-6.4z" fill="#fff"/>
+      <circle cx="16" cy="12.9" r="2.4" fill="#2563EB"/>
+    </symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0"/><path d="M5 12v8h14v-8"/><path d="M10 20v-4h4v4"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></symbol>
+    <symbol id="i-nfc" viewBox="0 0 24 24"><path d="M6 9a4.5 4.5 0 0 1 0 6"/><path d="M10 6.5a8.5 8.5 0 0 1 0 11"/><path d="M14 4a12.5 12.5 0 0 1 0 16"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h3M20 17v4h-3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="LOKVEX Media – back to top">
+        <svg class="logo-mark" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span class="logo-text">LOKVEX <span>Media</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a class="nav-link" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#how-it-works">How It Works</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-cta"><a class="btn btn-primary btn-sm" href="#contact">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Be Seen. Be Trusted. Grow.</p>
+          <h1 id="hero-title">Make Your Business Easier to Find. <span class="accent">Harder to Forget.</span></h1>
+          <p class="lead">We help local businesses strengthen their Google presence, build customer trust and make genuine customer feedback easier with smart digital solutions.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#services">Explore Our Services</a>
+            <a class="btn btn-secondary" href="#contact">Contact Us</a>
+          </div>
+          <ul class="hero-points" aria-label="What we offer">
+            <li>Google Business Profile</li>
+            <li>NFC review cards</li>
+            <li>QR code solutions</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <svg class="hero-art" viewBox="0 0 520 450" role="img" aria-labelledby="art-title art-desc">
+            <title id="art-title">A smartphone tapping an NFC review card</title>
+            <desc id="art-desc">An illustration of a phone showing a review screen next to a card with a contactless symbol.</desc>
+            <defs>
+              <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#2563EB" stop-opacity=".32"/>
+                <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <circle cx="270" cy="225" r="215" fill="url(#glow)"/>
+
+            <!-- Phone -->
+            <g class="art-float art-float-a">
+              <g transform="rotate(5 370 225)">
+                <rect x="275" y="30" width="190" height="390" rx="30" fill="#0B1220" stroke="#94A3B8" stroke-opacity=".5" stroke-width="2"/>
+                <rect x="285" y="42" width="170" height="366" rx="22" fill="#0F182A"/>
+                <rect x="345" y="52" width="50" height="10" rx="5" fill="#152037"/>
+
+                <text x="370" y="104" text-anchor="middle" fill="#fff" font-family="Outfit, system-ui, sans-serif" font-size="15" font-weight="600">Share your experience</text>
+                <text x="370" y="124" text-anchor="middle" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="11">How was your visit?</text>
+
+                <g fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <use href="#i-star" x="302" y="140" width="24" height="24"/>
+                  <use href="#i-star" x="330" y="140" width="24" height="24"/>
+                  <use href="#i-star" x="358" y="140" width="24" height="24"/>
+                  <use href="#i-star" x="386" y="140" width="24" height="24"/>
+                  <use href="#i-star" x="414" y="140" width="24" height="24"/>
+                </g>
+
+                <rect x="303" y="186" width="134" height="8" rx="4" fill="#1E2A44"/>
+                <rect x="303" y="204" width="108" height="8" rx="4" fill="#1E2A44"/>
+
+                <rect x="303" y="232" width="134" height="76" rx="10" fill="#0B1220" stroke="#94A3B8" stroke-opacity=".3"/>
+                <rect x="314" y="246" width="88" height="6" rx="3" fill="#1E2A44"/>
+                <rect x="314" y="260" width="64" height="6" rx="3" fill="#1E2A44"/>
+
+                <rect x="303" y="338" width="134" height="38" rx="10" fill="#2563EB"/>
+                <text x="370" y="362" text-anchor="middle" fill="#fff" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">Post review</text>
+              </g>
+            </g>
+
+            <!-- NFC card -->
+            <g class="art-float art-float-b">
+              <g transform="rotate(-10 165 335)">
+                <rect x="30" y="250" width="270" height="170" rx="18" fill="#152037" stroke="#2563EB" stroke-opacity=".65" stroke-width="1.5"/>
+                <use href="#logo-mark" x="52" y="270" width="30" height="30"/>
+                <text x="92" y="291" fill="#fff" font-family="Outfit, system-ui, sans-serif" font-size="19" font-weight="700" letter-spacing="1">LOKVEX</text>
+                <use href="#i-nfc" x="240" y="266" width="44" height="44" fill="none" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round"/>
+                <text x="52" y="366" fill="#fff" font-family="Outfit, system-ui, sans-serif" font-size="17" font-weight="600">Tap to leave a review</text>
+                <text x="52" y="388" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12">Hold your phone near the card</text>
+              </g>
+            </g>
+
+            <!-- Tap ripple -->
+            <g fill="none" stroke="#60A5FA" stroke-width="1.5">
+              <circle class="ripple" cx="300" cy="320" r="16" stroke-opacity=".55"/>
+              <circle class="ripple ripple-2" cx="300" cy="320" r="30" stroke-opacity=".35"/>
+              <circle class="ripple ripple-3" cx="300" cy="320" r="44" stroke-opacity=".2"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section section-alt" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div data-reveal>
+          <p class="eyebrow">About LOKVEX Media</p>
+          <h2 id="about-title">Helping Local Businesses Grow Digitally.</h2>
+          <p class="section-text">LOKVEX Media is built around a simple idea: when people search for a local business, what they find should reflect how good that business really is.</p>
+          <p class="section-text">We help businesses establish a stronger digital presence through Google profile management, simple review solutions and practical local visibility support, all explained in plain language and tailored to the way each business works.</p>
+        </div>
+
+        <ul class="pillars">
+          <li class="pillar" data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg></span>
+            <div>
+              <h3>Google profile management</h3>
+              <p>Accurate, complete and up-to-date business information where customers look first.</p>
+            </div>
+          </li>
+          <li class="pillar" data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></span>
+            <div>
+              <h3>Review solutions</h3>
+              <p>Smart NFC cards and QR codes that make it easy for real customers to share real feedback.</p>
+            </div>
+          </li>
+          <li class="pillar" data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <div>
+              <h3>Local visibility support</h3>
+              <p>Honest, practical guidance to help nearby customers find your business.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Our Services</p>
+          <h2 id="services-title">Everything your local business needs to be seen and trusted.</h2>
+          <p class="section-text">From a well-kept Google profile to simple tools that make feedback easier, here is how we can help.</p>
+        </div>
+
+        <ul class="card-grid">
+          <li class="card" data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-store"/></svg></span>
+            <h3>Google Business Profile Management</h3>
+            <p>We help you set up and look after your Google Business Profile, keeping your hours, photos, services and updates accurate and current.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></span>
+            <h3>Google Reviews Management</h3>
+            <p>Keep track of customer feedback and respond in a professional, consistent way, so future customers see a business that listens.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-nfc"/></svg></span>
+            <h3>NFC Review Cards</h3>
+            <p>Custom cards that let customers tap their phone to open your review page, a quick and friendly way to share genuine feedback.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-qr"/></svg></span>
+            <h3>QR Code Solutions</h3>
+            <p>Scannable QR codes for counters, tables, receipts or packaging that take customers straight to your review page.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span>
+            <h3>Local SEO Support</h3>
+            <p>Practical guidance to help your business show up for relevant local searches, with consistent details across the web.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <h3>Business Profile Optimisation</h3>
+            <p>We refine your Google Maps listing and keep your business information up to date, so customers find the right details first time.</p>
+          </li>
+        </ul>
+
+        <p class="services-note" data-reveal>Not sure which service fits? <a href="#contact">Tell us about your business</a> and we will suggest a sensible starting point.</p>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section id="how-it-works" class="section section-alt" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">How It Works</p>
+          <h2 id="how-title">A simple process, from first chat to ongoing support.</h2>
+        </div>
+
+        <ol class="steps">
+          <li data-reveal>
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Understand the business</h3>
+            <p>We start by learning about your business, your customers and what you want to achieve.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Set up and optimise</h3>
+            <p>We set up and improve your digital presence, beginning with your Google profile.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Add review solutions</h3>
+            <p>Where it suits your business, we provide NFC and QR review solutions for your customers.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>Monitor and support</h3>
+            <p>We monitor progress and provide ongoing support as your business changes.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY LOKVEX ============ -->
+    <section id="why-lokvex" class="section" aria-labelledby="why-title">
+      <div class="container why-grid">
+        <div class="why-intro" data-reveal>
+          <p class="eyebrow">Why Choose LOKVEX?</p>
+          <h2 id="why-title">A partner focused on your local reputation.</h2>
+          <p class="section-text">We keep things clear, personal and honest, with solutions designed around the way local businesses actually work.</p>
+          <aside class="note">
+            <h3>A note on honesty</h3>
+            <p>We do not promise Google rankings or positive reviews, and we never write fake ones. Our aim is to make it easier for real customers to share real experiences.</p>
+          </aside>
+        </div>
+
+        <ul class="why-list">
+          <li data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></span>
+            <div>
+              <h3>Personalised support</h3>
+              <p>We take time to understand your business, so what we recommend fits your goals and your customers.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg></span>
+            <div>
+              <h3>Transparent communication</h3>
+              <p>Plain-language explanations, so you always know what we are doing and why.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-zap"/></svg></span>
+            <div>
+              <h3>Modern digital solutions</h3>
+              <p>Google profile tools, NFC cards and QR codes: simple, current technology customers already know how to use.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <div>
+              <h3>Focus on local businesses</h3>
+              <p>Our work is built around the needs of neighbourhood shops, clinics, salons, restaurants and other local services.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+            <div>
+              <h3>Professional review management</h3>
+              <p>A consistent, courteous approach to customer feedback that reflects well on your brand.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-info" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let's talk about your business.</h2>
+          <p class="section-text">Share a few details and tell us what you would like to improve. We will get back to you with a sensible next step.</p>
+
+          <!-- CONTACT DETAILS: placeholders only. Add the real values in script.js (CONFIG)
+               and they will appear here automatically. -->
+          <ul class="contact-list">
+            <li data-contact="whatsapp">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg></span>
+              <div>
+                <span class="contact-label">WhatsApp</span>
+                <span class="contact-value"><span class="placeholder">[WhatsApp number – to be added]</span></span>
+              </div>
+            </li>
+            <li data-contact="email">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value"><span class="placeholder">[Email address – to be added]</span></span>
+              </div>
+            </li>
+            <li data-contact="instagram">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg></span>
+              <div>
+                <span class="contact-label">Instagram</span>
+                <span class="contact-value"><span class="placeholder">[Instagram handle – to be added]</span></span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="form-card" data-reveal>
+          <!-- BACKEND SETUP REQUIRED: this form has no server behind it yet.
+               Set CONFIG.formEndpoint in script.js (e.g. a Formspree, Netlify Forms or
+               your own API URL). Until then, a valid submit shows an honest
+               "not connected" message and sends nothing. -->
+          <form id="contact-form" class="form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Your name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required data-validate aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-business">Business name</label>
+                <input id="f-business" name="business" type="text" autocomplete="organization" required data-validate aria-describedby="f-business-error">
+                <p class="field-error" id="f-business-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone number</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required data-validate aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required data-validate aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error" aria-live="polite"></p>
+              </div>
+              <div class="field field-full">
+                <label for="f-message">Message</label>
+                <textarea id="f-message" name="message" rows="5" required data-validate aria-describedby="f-message-error"></textarea>
+                <p class="field-error" id="f-message-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <!-- Honeypot: hidden from people, catches basic spam bots -->
+            <div class="hp" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn-primary btn-block" type="submit">Submit enquiry</button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="#home" aria-label="LOKVEX Media – back to top">
+          <svg class="logo-mark" aria-hidden="true"><use href="#logo-mark"/></svg>
+          <span class="logo-text">LOKVEX <span>Media</span></span>
+        </a>
+        <p class="footer-tagline">Be Seen. Be Trusted. Grow.</p>
+      </div>
+
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> LOKVEX Media. All rights reserved.</p>
+      <p>We do not guarantee Google rankings or review outcomes. Google is a trademark of Google LLC; LOKVEX Media is not affiliated with Google.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
