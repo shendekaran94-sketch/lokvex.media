@@ -14,10 +14,10 @@
     // URL that receives the enquiry form (JSON POST). Examples: a Formspree
     // endpoint, a Netlify/Vercel function, or your own API.
     // While this is empty, the form validates but DOES NOT send anything.
-    formEndpoint: '',
+    formEndpoint: 'https://formspree.io/f/xrpkylyk',
 
     // WhatsApp number: country code + number, digits only.
-    whatsappNumber: '',
+    whatsappNumber: '8237722494',
 
     // Public contact email address.
     email: '',
